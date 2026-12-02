@@ -5,4 +5,4 @@
 ### 2) Get your input IDS (you can find them on https://adventofcode.com/2026/day/1/input)
 ### 3) Replace the input.txt file with your own (containing the IDS line-by-line)
 ### 4) Run with ```python solution.py```
-### 5) Read the answers from the terminal
+### 5) Read the answers to part 1 and 2 from the terminal

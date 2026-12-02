@@ -33,8 +33,8 @@ def main() -> None:
     product_top_3_ids = math.prod(top_3_top_bottom_ids[0])
     product_bottom_3_ids = math.prod(top_3_top_bottom_ids[1])
 
-    print(f"product of top 3 IDS: {product_top_3_ids}")
-    print(f"product of bottom 3 IDS: {product_bottom_3_ids}")
+    print(f"product of top 3 IDS (part 1): {product_top_3_ids}")
+    print(f"product of bottom 3 IDS (part 2): {product_bottom_3_ids}")
 
 if __name__ == "__main__":
     main()
