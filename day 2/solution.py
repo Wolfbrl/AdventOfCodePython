@@ -3,7 +3,7 @@ n = len(WAYPOINTS)
 
 # reads the input string from the input file (input.txt)
 def read_inputfile(file_name: str) -> str:
-    reader = open(file_name) 
+    reader = open(file_name)
     input = reader.read()
     reader.close()
     return input
